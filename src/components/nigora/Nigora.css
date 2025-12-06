@@ -1,0 +1,113 @@
+
+/* Envelope container */
+.envelope {
+  position: relative;
+  width: 300px;
+  height: 230px;
+  background: #f5edd1;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: visible;  /* IMPORTANT FIX */
+  transition: box-shadow 0.5s ease;
+}
+
+.nigora-container {
+  display: inline-block;     /* stays the size of your envelope */
+  position: relative;
+}
+
+
+/* Glow when opened */
+.open-glow {
+  box-shadow: 0 0 25px rgba(255,180,120,0.4);
+}
+
+/* Flap */
+.envelope-flap {
+  position: absolute;
+  top: 0;
+  width: 0;
+  height: 0;
+
+  border-left: 150px solid transparent;
+  border-right: 150px solid transparent;
+  border-top: 130px solid #ecdeb8;
+
+  transform-origin: top;
+  transition: transform 0.7s ease;
+  z-index: 20;
+}
+
+.envelope-flap.open {
+  transform: rotateX(180deg);
+}
+
+/* Bottom inner triangle */
+.envelope-bottom {
+  position: absolute;
+  top: 0;
+  width: 0;
+  height: 0;
+
+  border-left: 150px solid #e6cfa7;
+  border-right: 150px solid #e6cfa7;
+  border-bottom: 100px solid #e6cfa7;
+}
+
+/* Paper styles */
+.paper {
+  position: absolute;
+  right: 23%;
+  width: 54%;
+  height: 80%;
+  background: #ffffff;
+  padding: 8px;
+  font-size: 11px;
+  border-radius: 4px;
+  color: #444;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+
+  transition: 
+    bottom 1s ease, 
+    opacity 0.8s ease, 
+    transform 1s ease;
+
+  z-index: 999;
+  line-height: 1.2;
+}
+
+/* Paper closed */
+.paper-closed {
+  bottom: 0;
+  opacity: 0;
+  transform: scale(1);
+}
+
+/* Paper open animation */
+.paper-open {
+  bottom: 100px;
+  opacity: 1;
+  transform: scale(1.5);
+}
+
+/* Heart icon */
+.heart {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  transition: transform 0.7s ease;
+  z-index: 30;
+}
+
+.heart-open {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.heart-icon {
+  width: 24px;
+  height: 24px;
+  color: #ce4343;
+  filter: drop-shadow(0px 2px 3px rgba(0,0,0,0.25));
+}

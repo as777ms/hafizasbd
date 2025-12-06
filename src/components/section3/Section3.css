@@ -1,0 +1,38 @@
+.sec3_main{
+    display: flex;
+    /* background-color: red; */
+    justify-content: space-around;
+}
+
+.sec3_text{
+    width: 40%;
+    color: white;
+    /* background-color: aqua; */
+}
+
+.sec3_canvas_wrapper {
+  width: 40%;
+  height: 900px;
+  padding-top: 100px;
+}
+
+
+.parallax3 {
+  background-image: url("./autumnnorm.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* KEEP THIS */
+  height: 100vh; /* full screen */
+  position: relative;
+  overflow: hidden;
+}
+
+
+
+.niga_convert{
+  width: 25%;
+  height: 300px;
+  margin: auto;
+  margin-top: 500px;
+  /* background-color: red; */
+}

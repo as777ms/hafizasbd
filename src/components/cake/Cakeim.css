@@ -1,0 +1,8 @@
+.cake-wrapper {
+  width: 100%;
+  height: 70vh;        /* big and responsive */
+  min-height: 650px;   /* guarantees cake won't shrink */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

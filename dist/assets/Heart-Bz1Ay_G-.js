@@ -1,0 +1,1 @@
+import{j as r}from"./index-B0UaaB6e.js";import{u as o}from"./OrbitControls-CI7j-lR3.js";function m(t){const{scene:e}=o("/models/heart1k-v2.glb");return r.jsx("primitive",{object:e,...t})}export{m as default};

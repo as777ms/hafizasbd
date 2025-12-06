@@ -1,0 +1,76 @@
+.letter-wrapper {
+  position: relative;
+  width: 50%;
+  height: 600px; /* your canvas height */
+  margin: auto;
+  /* background-color: red; */
+}
+
+.letter-wrapper canvas {
+  width: 100%;
+  height: 100%;
+}
+
+/* OVERLAY that sits ON TOP of the 3D letter */
+/* Bigger, more dramatic letter */
+.letter-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  padding: 55px;
+  width: 650px;  /* bigger letter */
+
+  background: url("./ancientpaper.jpg");
+  background-size: cover;
+
+  border: 4px solid #1a0e05;
+  border-radius: 6px;
+
+  box-shadow:
+    0px 0px 35px rgba(0,0,0,0.6),
+    inset 0px 0px 60px rgba(0,0,0,0.55);
+
+  animation: scrollDrop 0.6s ease-out;
+  z-index: 50;
+}
+
+/* ANCIENT TEXT */
+.letter-text {
+  font-family: "IM Fell English", serif;
+  font-size: 1.1rem;       /* bigger */
+  line-height: 1.1rem;     /* airy ancient spacing */
+  color: #2a1a0e;
+  letter-spacing: 0.02rem; /* subtle ancient spacing */
+  text-shadow:
+    0px 1px 0px rgba(0,0,0,0.2),
+    0px 0px 5px rgba(0,0,0,0.1); /* ink bleed vibe */
+  
+  padding: 20px 10px;
+}
+
+/* Exit button upgrade */
+.letter-exit {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+
+  background: rgba(0,0,0,0.65);
+  color: white;
+  border: none;
+
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+
+  cursor: pointer;
+  font-size: 1.3rem;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.letter-exit:hover {
+  background: rgba(0,0,0,0.85);
+  transform: scale(1.1);
+}

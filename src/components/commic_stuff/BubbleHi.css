@@ -1,0 +1,10 @@
+.bubble--highlight {
+  background: url('data:image/svg+xml;utf8,<svg width="100" height="100" opacity="0.8" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><g fill="%23d68810"><circle cx="25" cy="25" r="12.5"/><circle cx="75" cy="75" r="12.5"/><circle cx="75" cy="25" r="12.5"/><circle cx="25" cy="75" r="12.5"/></g></svg>')
+              #ffcd28;
+  background-size: 13px, 100%;
+  font-weight: 700;
+}
+
+.bubble--highlight:after {
+  content: "!";
+}

@@ -1,0 +1,51 @@
+.section2_main {
+  width: 100%;
+  display: flex;
+  margin: auto;
+  justify-content: space-evenly;
+  /* margin: auto; */
+}
+
+
+.sec2_wolf{
+    width: 50%;
+    height: 600px;
+    margin-top: 100px;
+    margin-left: 200px;
+    /* background-color: aqua; */
+}
+
+.sec2_text{
+    width: 20%;
+    color: wheat;
+    position: relative;
+}
+
+.bubble-overlay1q{
+  position: absolute;
+  left: -21%;
+  top: 90%;
+  transform: translateX(-10%);
+  z-index: 10;
+  pointer-events: none;
+  /* color: black; */
+}
+
+.another {
+  width: 60% !important;
+  height: 400px;
+  /* margin-right: 400px; */
+}
+
+
+.another2 {
+  width: 100%;
+  background: rgba(255, 0, 0, 0.2);
+}
+
+
+.bubble {
+  max-width: 500px; 
+  position: relative;
+  /* padding, background, vibes */
+}

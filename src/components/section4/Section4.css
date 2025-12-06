@@ -1,0 +1,110 @@
+.sect4_main{
+    width: 80%;
+    margin: auto;
+    height: 1200px;
+    background-color: #772014;
+    display: flex;
+    justify-content: space-around;
+    padding-top: 200px;
+}
+
+
+
+.sect4_left{
+    width: 48%;
+    height: 800px;
+    /* background-color: yellow; */
+}
+
+
+.sect4_right{
+    width: 48%;
+    height: 1200px;
+    /* background-color: yellow; */
+}
+
+
+.sect4_left .comic-panel,
+.sect4_right .comic-panel {
+    border-radius: 10%;
+  height: 100%;   /* fills the 800px column height */
+  
+}
+
+.comic-panel {
+  position: relative;
+  width: 100%;
+  height: 100%;        /* makes panel fill the parent */
+  overflow: hidden;     /* keeps image inside panel */
+}
+
+.comic-photo {
+  width: 80%;
+  height: 80%;
+  object-fit: cover;     /* THIS is the magic */
+  object-position: center; 
+  display: block;
+}
+
+
+.comic-text-overlay {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  
+  background: white;
+  border: 4px solid black;
+  padding: 8px 20px;
+  border-radius: 10px;
+  max-width: 80%;
+  
+  font-family: "Dekko", cursive;
+  font-size: 1.4rem;
+  text-transform: uppercase;
+
+  /* comic drop-shadow effect */
+  box-shadow: 6px 6px 0 #000;
+}
+
+
+
+.bubble-overlay {
+  position: absolute;
+  top: 20px;                    /* distance from the top */
+  left: 50%;
+  transform: translateX(-10%); /* center horizontally */
+  z-index: 10;                 /* keep it above the image */
+  pointer-events: none;        /* makes bubble not block clicks */
+}
+
+
+
+.bubble-overlay1{
+  position: absolute;
+  top: 600px;                    
+  left: 30%;
+  transform: translateX(-50%); 
+  z-index: 10;                 
+  pointer-events: none;        
+}
+
+
+.comic-text-overlay {
+  position: absolute;
+  bottom: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  
+  background: white;
+  border: 4px solid black;
+  padding: 8px 20px;
+  border-radius: 10px;
+  max-width: 80%;
+  
+  font-family: "Dekko", cursive;
+  font-size: 1.4rem;
+  text-transform: uppercase;
+
+  box-shadow: 6px 6px 0 #000;
+}
